@@ -1,0 +1,4 @@
+{
+  "_help": "One entry per brand once the program has approved us. link_template: a URL containing {url}, which is replaced by the product's own page URL, or a plain landing link with no {url}. code: the coupon code, shown beside the link. Leave a brand out until approved.",
+  "example_brand": {"program": "UpPromote", "link_template": "{url}?REPLACE_WITH_REAL_PARAMETER", "code": "OURCODE", "commission_note": "10%"}
+}

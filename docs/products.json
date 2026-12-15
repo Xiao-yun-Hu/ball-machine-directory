@@ -1,0 +1,301 @@
+{
+ "title": "Ball Machine Directory",
+ "price_checked": "2026-12-12",
+ "price_note": "Prices are US dollars from each brand's official store on 2026-12-12 unless a row says otherwise. Sale prices change often; confirm at the store.",
+ "ordering": "Listed by price. Commission rates play no part in the order.",
+ "disclosure": null,
+ "products": [
+  {
+   "id": "tenniix-basic",
+   "brand": "tenniix",
+   "name": "Tenniix Basic",
+   "type": "feeder",
+   "price_usd": 720,
+   "moves": false,
+   "tracks_player": false,
+   "sports": [
+    "tennis"
+   ],
+   "note": "No camera.",
+   "url": "https://tenniix.ai/",
+   "brand_name": "Tenniix",
+   "type_description": "Feeds balls; no player tracking",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://tenniix.ai/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "tenniix-s",
+   "brand": "tenniix",
+   "name": "Tenniix S",
+   "type": "tracking_feeder",
+   "price_usd": 849,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "note": "Cameras and UWB tracking.",
+   "url": "https://tenniix.ai/",
+   "brand_name": "Tenniix",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://tenniix.ai/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "tenniix-pro",
+   "brand": "tenniix",
+   "name": "Tenniix Pro",
+   "type": "tracking_feeder",
+   "price_usd": 1110,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "note": "Vision tracking.",
+   "url": "https://tenniix.ai/",
+   "brand_name": "Tenniix",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://tenniix.ai/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "lumistar-tero",
+   "brand": "lumistar",
+   "name": "Lumistar TERO",
+   "type": "feeder",
+   "price_usd": 799,
+   "moves": false,
+   "tracks_player": false,
+   "sports": [
+    "tennis"
+   ],
+   "note": "Base unit, no camera.",
+   "url": "https://lumistar.ai/",
+   "brand_name": "Lumistar",
+   "type_description": "Feeds balls; no player tracking",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://lumistar.ai/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "lumistar-tero-pro",
+   "brand": "lumistar",
+   "name": "Lumistar TERO Pro",
+   "type": "tracking_feeder",
+   "price_usd": 1499,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "note": "Vision tracking.",
+   "url": "https://lumistar.ai/",
+   "brand_name": "Lumistar",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://lumistar.ai/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "pongbot-aura",
+   "brand": "pongbot",
+   "name": "Pongbot Aura",
+   "type": "feeder",
+   "price_usd": 750,
+   "moves": false,
+   "tracks_player": false,
+   "sports": [
+    "tennis",
+    "pickleball",
+    "padel"
+   ],
+   "weight_kg": 8.9,
+   "note": "Multi-sport; 8.9 kg on its store page.",
+   "url": "https://store.pongbotsports.com/products/aura",
+   "brand_name": "Pongbot",
+   "type_description": "Feeds balls; no player tracking",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://store.pongbotsports.com/products/aura",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "pongbot-aura-s",
+   "brand": "pongbot",
+   "name": "Pongbot Aura S",
+   "type": "tracking_feeder",
+   "price_usd": 1100,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis",
+    "pickleball",
+    "padel"
+   ],
+   "note": "Dual cameras.",
+   "url": "https://store.pongbotsports.com/products/aura",
+   "brand_name": "Pongbot",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://store.pongbotsports.com/products/aura",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "pongbot-pace-s",
+   "brand": "pongbot",
+   "name": "Pongbot PACE S",
+   "type": "feeder",
+   "price_usd": 999,
+   "moves": false,
+   "tracks_player": false,
+   "sports": [
+    "tennis"
+   ],
+   "price_source": "Amazon, Dec 8-11",
+   "note": "Feeds balls. The brand's own store price is about $60-200 higher.",
+   "url": "https://store.pongbotsports.com/products/pace-s",
+   "brand_name": "Pongbot",
+   "type_description": "Feeds balls; no player tracking",
+   "price_checked": "2026-12-12",
+   "buy_url": "https://store.pongbotsports.com/products/pace-s",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "pongbot-pace-s-pro",
+   "brand": "pongbot",
+   "name": "Pongbot PACE S Pro",
+   "type": "tracking_feeder",
+   "price_usd": 1240,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "price_source": "Amazon, Dec 8-11",
+   "note": "UWB player tracking. The brand's own store price is about $60-200 higher.",
+   "url": "https://store.pongbotsports.com/products/pace-s",
+   "brand_name": "Pongbot",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "buy_url": "https://store.pongbotsports.com/products/pace-s",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "tennibot-partner-lite",
+   "brand": "tennibot",
+   "name": "Tennibot Partner Lite",
+   "type": "tracking_feeder",
+   "price_usd": 1525,
+   "moves": false,
+   "tracks_player": true,
+   "sports": [
+    "tennis",
+    "pickleball",
+    "padel"
+   ],
+   "note": "4K cameras; stays where you set it.",
+   "url": "https://tennibot.com/tennis",
+   "brand_name": "Tennibot",
+   "type_description": "Feeds balls and tracks the player; stays in place",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://tennibot.com/tennis",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "tennibot-partner-v2",
+   "brand": "tennibot",
+   "name": "Tennibot Partner V2",
+   "type": "self_moving",
+   "price_usd": 2325,
+   "moves": true,
+   "tracks_player": true,
+   "sports": [
+    "tennis",
+    "pickleball",
+    "padel"
+   ],
+   "note": "Drives around the court.",
+   "url": "https://tennibot.com/tennis",
+   "brand_name": "Tennibot",
+   "type_description": "Drives around the court while feeding",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://tennibot.com/tennis",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "aceii-a1",
+   "brand": "aceii",
+   "name": "AceiiLab A1",
+   "type": "self_moving",
+   "price_usd": 2399,
+   "moves": true,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "note": "Drives around the court.",
+   "url": "https://aceiilab.com/",
+   "brand_name": "AceiiLab",
+   "type_description": "Drives around the court while feeding",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://aceiilab.com/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "acemate-s10",
+   "brand": "acemate",
+   "name": "Acemate S10",
+   "type": "rally_robot",
+   "price_usd": 1999,
+   "list_price_usd": 2499,
+   "moves": true,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "weight_kg": 18,
+   "note": "Moves and returns shots; about 18 kg; sale price.",
+   "url": "https://www.acematetennis.com/",
+   "brand_name": "Acemate",
+   "type_description": "Moves and returns your shots",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://www.acematetennis.com/",
+   "is_affiliate_link": false
+  },
+  {
+   "id": "acemate-s10-pro",
+   "brand": "acemate",
+   "name": "Acemate S10 Pro",
+   "type": "rally_robot",
+   "price_usd": 2599,
+   "list_price_usd": 2999,
+   "moves": true,
+   "tracks_player": true,
+   "sports": [
+    "tennis"
+   ],
+   "note": "100 balls, 75 mph; ship date not stated.",
+   "url": "https://www.acematetennis.com/products/acemate-tennis-robot-s10-pro",
+   "brand_name": "Acemate",
+   "type_description": "Moves and returns your shots",
+   "price_checked": "2026-12-12",
+   "price_source": "official store",
+   "buy_url": "https://www.acematetennis.com/products/acemate-tennis-robot-s10-pro",
+   "is_affiliate_link": false
+  }
+ ]
+}

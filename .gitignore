@@ -1,0 +1,4 @@
+Directory_Project_Plan_*.html
+__pycache__/
+*.pyc
+.DS_Store

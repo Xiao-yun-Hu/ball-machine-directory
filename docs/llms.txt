@@ -1,0 +1,6 @@
+# Ball Machine Directory
+
+> Tennis and pickleball ball machines. 14 machines; prices checked 2026-12-12. Listed by price. Commission rates play no part in the order.
+
+- [Directory page](https://xiao-yun-hu.github.io/ball-machine-directory/): filterable table
+- [products.json](https://xiao-yun-hu.github.io/ball-machine-directory/products.json): the same data for programs
