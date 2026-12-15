@@ -1,0 +1,65 @@
+{
+ "directory": "Ball machine directory",
+ "status": "public",
+ "disclosure": "Some links on this site are affiliate links: if you buy after clicking, the site may earn a commission at no cost to you. Each result says whether its link is an affiliate link. Prices are what we saw on the date shown and change often; check the brand page before buying.",
+ "generated_on": "2026-12-15",
+ "product": {
+  "id": "pongbot-pace-s",
+  "name": "PACE S",
+  "brand": {
+   "id": "pongbot",
+   "name": "Pongbot",
+   "site_url": "https://store.pongbotsports.com"
+  },
+  "sports": [
+   "tennis"
+  ],
+  "status": "on_sale",
+  "summary": "Ball machine that feeds balls; not self-moving.",
+  "specs": {
+   "weight_kg": null,
+   "ball_capacity": null,
+   "max_speed_mph": null,
+   "has_camera": null,
+   "self_moving": false,
+   "other": {}
+  },
+  "current_selling_price": {
+   "usd": 999.0,
+   "channel": "amazon",
+   "observed_on": "2026-12-08",
+   "source_url": "https://www.amazon.com",
+   "source_level": "observed"
+  },
+  "prices": [
+   {
+    "kind": "selling",
+    "usd": 1200.0,
+    "channel": "brand_store",
+    "observed_on": "2026-12-12",
+    "observed_until": null,
+    "source_url": "https://store.pongbotsports.com",
+    "source_level": "observed",
+    "note": null
+   },
+   {
+    "kind": "selling",
+    "usd": 999.0,
+    "channel": "amazon",
+    "observed_on": "2026-12-08",
+    "observed_until": "2026-12-11",
+    "source_url": "https://www.amazon.com",
+    "source_level": "observed",
+    "note": "Amazon listing"
+   }
+  ],
+  "link": {
+   "url": "https://store.pongbotsports.com",
+   "is_affiliate": false,
+   "coupon_code": null,
+   "precision": "brand_home"
+  },
+  "data_origin": "our v14 report text (official stores and Amazon, observed Dec 8-12 2026); not re-checked against the live page",
+  "url": "https://xiao-yun-hu.github.io/ball-machine-directory/products/pongbot-pace-s.json"
+ }
+}

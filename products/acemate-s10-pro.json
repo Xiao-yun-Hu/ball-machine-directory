@@ -1,0 +1,65 @@
+{
+ "directory": "Ball machine directory",
+ "status": "public",
+ "disclosure": "Some links on this site are affiliate links: if you buy after clicking, the site may earn a commission at no cost to you. Each result says whether its link is an affiliate link. Prices are what we saw on the date shown and change often; check the brand page before buying.",
+ "generated_on": "2026-12-15",
+ "product": {
+  "id": "acemate-s10-pro",
+  "name": "Acemate S10 Pro",
+  "brand": {
+   "id": "acemate",
+   "name": "Acemate",
+   "site_url": "https://www.acematetennis.com"
+  },
+  "sports": [
+   "tennis"
+  ],
+  "status": "preorder",
+  "summary": "Larger S10; deposit stage, ship date not stated.",
+  "specs": {
+   "weight_kg": null,
+   "ball_capacity": 100,
+   "max_speed_mph": 75.0,
+   "has_camera": null,
+   "self_moving": null,
+   "other": {}
+  },
+  "current_selling_price": {
+   "usd": 2599.0,
+   "channel": "brand_store",
+   "observed_on": "2026-12-12",
+   "source_url": "https://www.acematetennis.com",
+   "source_level": "observed"
+  },
+  "prices": [
+   {
+    "kind": "list",
+    "usd": 2999.0,
+    "channel": "brand_store",
+    "observed_on": "2026-12-12",
+    "observed_until": null,
+    "source_url": "https://www.acematetennis.com",
+    "source_level": "observed",
+    "note": null
+   },
+   {
+    "kind": "selling",
+    "usd": 2599.0,
+    "channel": "brand_store",
+    "observed_on": "2026-12-12",
+    "observed_until": null,
+    "source_url": "https://www.acematetennis.com",
+    "source_level": "observed",
+    "note": null
+   }
+  ],
+  "link": {
+   "url": "https://www.acematetennis.com",
+   "is_affiliate": false,
+   "coupon_code": null,
+   "precision": "brand_home"
+  },
+  "data_origin": "our v14 report text (official stores and Amazon, observed Dec 8-12 2026); not re-checked against the live page",
+  "url": "https://xiao-yun-hu.github.io/ball-machine-directory/products/acemate-s10-pro.json"
+ }
+}

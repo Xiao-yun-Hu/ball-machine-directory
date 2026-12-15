@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiao-yun-hu.github.io/ball-machine-directory/sitemap.xml

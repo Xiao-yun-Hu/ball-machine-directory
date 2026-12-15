@@ -1,0 +1,55 @@
+{
+ "directory": "Ball machine directory",
+ "status": "public",
+ "disclosure": "Some links on this site are affiliate links: if you buy after clicking, the site may earn a commission at no cost to you. Each result says whether its link is an affiliate link. Prices are what we saw on the date shown and change often; check the brand page before buying.",
+ "generated_on": "2026-12-15",
+ "product": {
+  "id": "tenniix-ultra",
+  "name": "Tenniix Ultra",
+  "brand": {
+   "id": "tenniix",
+   "name": "Tenniix",
+   "site_url": "https://tenniix.ai"
+  },
+  "sports": [
+   "tennis"
+  ],
+  "status": "announced",
+  "summary": "Vision module plus a wheel base; announced, not in the US store on Dec 12.",
+  "specs": {
+   "weight_kg": null,
+   "ball_capacity": null,
+   "max_speed_mph": null,
+   "has_camera": true,
+   "self_moving": true,
+   "other": {}
+  },
+  "current_selling_price": {
+   "usd": 1599.0,
+   "channel": "brand_store",
+   "observed_on": "2026-12-12",
+   "source_url": "https://tenniix.ai",
+   "source_level": "company_claim"
+  },
+  "prices": [
+   {
+    "kind": "selling",
+    "usd": 1599.0,
+    "channel": "brand_store",
+    "observed_on": "2026-12-12",
+    "observed_until": null,
+    "source_url": "https://tenniix.ai",
+    "source_level": "company_claim",
+    "note": "Announced price, not purchasable in the US store"
+   }
+  ],
+  "link": {
+   "url": "https://tenniix.ai",
+   "is_affiliate": false,
+   "coupon_code": null,
+   "precision": "brand_home"
+  },
+  "data_origin": "our v14 report text (official stores and Amazon, observed Dec 8-12 2026); not re-checked against the live page",
+  "url": "https://xiao-yun-hu.github.io/ball-machine-directory/products/tenniix-ultra.json"
+ }
+}
